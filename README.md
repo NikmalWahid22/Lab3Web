@@ -5,8 +5,6 @@
 
 # Pratikum 3: HTML Lanjutan
 
-Pada pratikum kedua, kita belajar menggunakan CSS untuk mengatur tampilan web. Dengan CSS kita mengubah warna, ukuran, fontm dan gaya elemen HTML agar halaman terlihat rapi dan menarik. 
-
 ## Intruksi Praktikum 
 - Siapkan Text editor seperti VScode
 - Buat file baru
@@ -14,7 +12,7 @@ Pada pratikum kedua, kita belajar menggunakan CSS untuk mengatur tampilan web. D
 - Mengikuti langkah-langkah yang tertera
 - Lakukan validasi dokumen CSS
 
-### Membuat List
+# Membuat List
 ## Langkah-langkah pratikum 
 Membuat dokumen HTML seperti berikut: 
 ```
@@ -43,6 +41,7 @@ Membuat dokumen HTML seperti berikut:
          </ol>
     </section>
 ```
+![Step1](ss1.png)
 ## Membuat Unordered List 
 ```
 <section>
@@ -54,6 +53,7 @@ Membuat dokumen HTML seperti berikut:
         </ul>
     </section>
 ```
+![Step2](ss2.png)
 ## Membuat Description List
 ```
 <section id="unorder-list">
@@ -70,8 +70,9 @@ Membuat dokumen HTML seperti berikut:
         </dl>
     </section>
 ```
+![Step3](ss3.png)
 
-### Membuat Tabel 
+# Membuat Tabel 
 ## Membuat pratikum
 ```
 <!DOCTYPE html>
@@ -90,31 +91,36 @@ Membuat dokumen HTML seperti berikut:
 ```
 ## Menambahkan kode 
 ```
-<table border="1" cellpadding="4" cellspacing="">
-        <thead>
-            <tr>
-                <th>No.</th>
-                <th>Fakultas</th>
-                <th>Program Studi</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>1.</td>
-                <td rowspan="3">Teknik</td>
-                <td>Teknik Informatika</td>
-            </tr>
-            <tr>
-                <td>2.</td>
-                <td>Teknik Industri</td>
-            </tr>
-            <tr>
-                <td>3.</td>
-                <td>Teknik Lingkungan</td>
-            </tr>
-        </tbody>
-    </table>
+<table border="1" cellpadding="4" cellspacing="0">
+    <thead>
+        <tr>
+            <th>No.</th>
+            <th>Fakultas</th>
+            <th>Program Studi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1.</td>
+            <td>Teknik</td>
+            <td>Teknik Informatika</td>
+        </tr>
+        <tr>
+            <td>2.</td>
+            <td>Teknik</td>
+            <td>Teknik Industri</td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>Teknik</td>
+            <td>Teknik Lingkungan</td>
+        </tr>
+    </tbody>
+</table>
+
 ```
+![Step4](ss4.png)
+
 ## Mengatur Margin dan Padding
 ```
  <table border="1" cellpadding="4" cellspacing="0">
@@ -146,7 +152,8 @@ Membuat dokumen HTML seperti berikut:
     </tbody>
 </table>
 ```
-### Membuat Form 
+![Step5](ss5.png)
+# Membuat Form 
 ## Membuat File baru
 ```
 <!DOCTYPE html>
@@ -163,6 +170,7 @@ Membuat dokumen HTML seperti berikut:
 </body>
 </html>
 ```
+![Step6](ss6.png)
 ## Menambahkan kode untuk membuat tabel sederhana
 ```
 <form action="proses.php" method="Post">
@@ -205,8 +213,10 @@ Membuat dokumen HTML seperti berikut:
         }
     </style>
 ```
+![Step7](ss7.png)
 
-
-
+# Pertanyaan dan Tugas
+1. Buatlah form yang menampilkan dropdown menu dan listbox dengan multiple selection.
+   
 
 
